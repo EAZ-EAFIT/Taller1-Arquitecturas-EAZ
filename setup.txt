@@ -1,0 +1,7 @@
+1. Iniciar MySQL en XAMPP.
+2. Crear base de datos vacía.
+3. En env actualizar DB_DATABASE, DB_USERNAME, DB_PASSWORD.
+4. Ejecutar:
+   php artisan key:generate
+   php artisan migrate
+   php artisan serve

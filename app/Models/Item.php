@@ -10,10 +10,12 @@ class Item extends Model
     use HasFactory;
 
     /**
-     * PRODUCT ATTRIBUTES
+     * ITEM ATTRIBUTES
      * $this->attributes['id'] - int - contains the product primary key (id)
      * $this->attributes['quantity'] - int - contains the product quantity
      * $this->attributes['price'] - int - contains the product price
+     * $this->attributes['created_at'] - string - contains the timestamp of creation
+     * $this->attributes['updated_at'] - string - contains the timestamp of updates
      */
     protected $fillable = ['price', 'quantity'];
 
